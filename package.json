@@ -1,0 +1,9 @@
+{
+  "name": "ebasket-sniper-superbet-sse-real",
+  "version": "6.0.0",
+  "private": true,
+  "scripts": {
+    "build": "echo Superbet SSE static app ready"
+  },
+  "dependencies": {}
+}
